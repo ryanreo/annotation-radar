@@ -1,0 +1,355 @@
+{
+  "title": "10 high-quality annotation sites — all annotation types",
+  "generated_at": "2026-10-29",
+  "criteria": "Editorial quality score (0–100) weighing legitimacy, payment clarity, breadth of annotation types, Kenya access, and active work. Every site covers at least four of the six annotation families; five cover all six. The shortlist as a whole covers every family.",
+  "taxonomy": [
+    {
+      "id": "video",
+      "label": "Video",
+      "note": "Frame-by-frame, object tracking, action/event labeling, VLA and robotics video."
+    },
+    {
+      "id": "image",
+      "label": "Image",
+      "note": "Bounding boxes, polygons, segmentation, keypoints, OCR, medical imaging."
+    },
+    {
+      "id": "audio",
+      "label": "Audio",
+      "note": "Transcription, diarization, speech collection, sound-event labeling."
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "note": "NER, classification, ranking, RLHF, moderation, document annotation."
+    },
+    {
+      "id": "3d",
+      "label": "3D / LiDAR",
+      "note": "Point clouds, cuboids, 3D tracking, sensor fusion, autonomous-vehicle data."
+    },
+    {
+      "id": "multimodal",
+      "label": "Multimodal",
+      "note": "Combined video+text, audio+text, sensor fusion, agent traces, VLA."
+    }
+  ],
+  "coverage": {
+    "video": {
+      "count": 10,
+      "sites": [
+        "iMerit",
+        "Sama",
+        "TELUS Digital AI Community",
+        "CloudFactory",
+        "SME Careers (SuperAnnotate)",
+        "micro1",
+        "Digital Divide Data (DDD)",
+        "Shaip",
+        "YPAI",
+        "BLEND Localization"
+      ]
+    },
+    "image": {
+      "count": 10,
+      "sites": [
+        "iMerit",
+        "Sama",
+        "TELUS Digital AI Community",
+        "CloudFactory",
+        "SME Careers (SuperAnnotate)",
+        "micro1",
+        "Digital Divide Data (DDD)",
+        "Shaip",
+        "YPAI",
+        "BLEND Localization"
+      ]
+    },
+    "audio": {
+      "count": 8,
+      "sites": [
+        "iMerit",
+        "Sama",
+        "TELUS Digital AI Community",
+        "SME Careers (SuperAnnotate)",
+        "micro1",
+        "Shaip",
+        "YPAI",
+        "BLEND Localization"
+      ]
+    },
+    "text": {
+      "count": 10,
+      "sites": [
+        "iMerit",
+        "Sama",
+        "TELUS Digital AI Community",
+        "CloudFactory",
+        "SME Careers (SuperAnnotate)",
+        "micro1",
+        "Digital Divide Data (DDD)",
+        "Shaip",
+        "YPAI",
+        "BLEND Localization"
+      ]
+    },
+    "3d": {
+      "count": 7,
+      "sites": [
+        "iMerit",
+        "Sama",
+        "TELUS Digital AI Community",
+        "CloudFactory",
+        "SME Careers (SuperAnnotate)",
+        "micro1",
+        "Digital Divide Data (DDD)"
+      ]
+    },
+    "multimodal": {
+      "count": 7,
+      "sites": [
+        "iMerit",
+        "Sama",
+        "TELUS Digital AI Community",
+        "CloudFactory",
+        "SME Careers (SuperAnnotate)",
+        "micro1",
+        "Digital Divide Data (DDD)"
+      ]
+    }
+  },
+  "sites": [
+    {
+      "rank": 1,
+      "name": "iMerit",
+      "url": "https://imerit.ai/careers",
+      "apply_url": "https://imerit.ai/careers",
+      "type": "Enterprise annotation",
+      "kenya": "likely",
+      "pay": "Varies by project; enterprise/contract rates",
+      "quality": 96,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 6,
+      "why": "Managed enterprise delivery across every annotation family, plus a live worldwide video-annotation contractor role.",
+      "coverage_note": "Image, video, audio, text, LiDAR/3D, DICOM, PDF, and multimodal sensor work.",
+      "kenya_note": "Global contractor projects; enterprise delivery centers are mostly India. Confirm Kenya eligibility per project.",
+      "evidence": "https://imerit.ai/solutions/computer-vision/data-annotation-services/",
+      "caveat": "Not a self-serve gig platform — roles arrive through careers pages, contractor posts, or project vendors."
+    },
+    {
+      "rank": 2,
+      "name": "Sama",
+      "url": "https://www.sama.com/careers",
+      "apply_url": "https://www.sama.com/careers",
+      "type": "Kenya-based BPO",
+      "kenya": "eligible",
+      "pay": "Local market salary",
+      "quality": 94,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 6,
+      "why": "Nairobi-based B Corp with production-grade image, video, 3D/LiDAR, audio, text, and multimodal work.",
+      "coverage_note": "Text, image, video, 3D/LiDAR, audio, and multimodal combinations.",
+      "kenya_note": "Kenya and Uganda operations; most roles are location-based rather than global remote.",
+      "evidence": "https://www.sama.com/primary-services",
+      "caveat": "Not a global remote platform; check Nairobi roles and shift requirements."
+    },
+    {
+      "rank": 3,
+      "name": "TELUS Digital AI Community",
+      "url": "https://www.telusinternational.com/careers/ai-community",
+      "apply_url": "https://www.telusinternational.com/careers/ai-community",
+      "type": "Global AI community",
+      "kenya": "likely",
+      "pay": "Often $8–$20/hr; varies by project",
+      "quality": 93,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 6,
+      "why": "One of the broadest verified coverage sets — video, image, audio, text, 3D sensor fusion, and geo data — with active Kenya listings.",
+      "coverage_note": "Video, image, audio, text, 3D sensor fusion, and geo/multimodal data.",
+      "kenya_note": "Kenya AI Community roles appear regularly; country eligibility varies by project.",
+      "evidence": "https://www.telusdigital.com/solutions/data-for-ai-training/data-annotation-services",
+      "caveat": "Assessments and project matching required; pay and volume vary."
+    },
+    {
+      "rank": 4,
+      "name": "CloudFactory",
+      "url": "https://www.cloudfactory.com/careers",
+      "apply_url": "https://www.cloudfactory.com/careers",
+      "type": "Managed annotation BPO",
+      "kenya": "eligible",
+      "pay": "Local monthly salary",
+      "quality": 91,
+      "annotation_types": [
+        "video",
+        "image",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 5,
+      "why": "Kenya delivery operations and managed image, video, text, LiDAR/3D, and sensor-fusion workflows at scale.",
+      "coverage_note": "Image, video, text/transcription, LiDAR/3D, and sensor fusion; audio is project-dependent.",
+      "kenya_note": "Operates in Kenya, Nepal, the Philippines, and Colombia.",
+      "evidence": "https://www.cloudfactory.com/use-cases",
+      "caveat": "Employment-like and location-dependent; roles vary by site and project."
+    },
+    {
+      "rank": 5,
+      "name": "SME Careers (SuperAnnotate)",
+      "url": "https://sme.careers",
+      "apply_url": "https://sme.careers",
+      "type": "Expert network",
+      "kenya": "eligible",
+      "pay": "Up to $150/hr; median ceiling around $47.5/hr",
+      "quality": 90,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 6,
+      "why": "Expert network on SuperAnnotate, whose editor covers image, video, audio, text, LiDAR, and multimodal work; high hourly ceiling.",
+      "coverage_note": "SuperAnnotate supports all six families; actual SME projects skew language, coding, and expert evaluation.",
+      "kenya_note": "Hires in nearly 90 countries, including Kenya; weekly pay through Deel.",
+      "evidence": "https://www.superannotate.com/annotation-tool",
+      "caveat": "Matching can take weeks; not every project uses every modality."
+    },
+    {
+      "rank": 6,
+      "name": "micro1",
+      "url": "https://www.micro1.ai/jobs",
+      "apply_url": "https://www.micro1.ai/jobs",
+      "type": "AI-training marketplace",
+      "kenya": "eligible",
+      "pay": "Entry annotation ~$6–$8/hr; video ~$8–$10/hr; expert roles much higher",
+      "quality": 89,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 6,
+      "why": "High-volume AI-training and annotation marketplace with video, image, audio, text, 2D/3D, and robotics-multimodal projects.",
+      "coverage_note": "Data annotation plus video/audio/image/text and 2D/3D robotics projects; project-dependent.",
+      "kenya_note": "Kenya is not on micro1's excluded-country list; high volume of Kenya-eligible roles.",
+      "evidence": "https://www.micro1.ai/robotics",
+      "caveat": "Entry rates are low and project matching is required; AI interview."
+    },
+    {
+      "rank": 7,
+      "name": "Digital Divide Data (DDD)",
+      "url": "https://www.digitaldividedata.com/careers",
+      "apply_url": "https://www.digitaldividedata.com/careers",
+      "type": "Kenya-based BPO",
+      "kenya": "eligible",
+      "pay": "Local salary; training stipend for boot camps",
+      "quality": 88,
+      "annotation_types": [
+        "video",
+        "image",
+        "text",
+        "3d",
+        "multimodal"
+      ],
+      "coverage_count": 5,
+      "why": "Nairobi delivery center; AV/ADAS boot camps covering LiDAR, 3D boxes, image/video, sensor fusion, and transcription.",
+      "coverage_note": "Image, video, LiDAR/3D, sensor fusion, and text/transcription; audio is project-dependent.",
+      "kenya_note": "Has Kenya operations and has posted AV/ADAS data-labeler roles in Nairobi.",
+      "evidence": "https://ke.linkedin.com/jobs/view/data-labelers-av-adas-at-digital-divide-data-ddd-4473288537",
+      "caveat": "AV/ADAS roles often require 1+ years experience and an in-person boot camp; not all roles are entry-level."
+    },
+    {
+      "rank": 8,
+      "name": "Shaip",
+      "url": "https://www.shaip.com",
+      "apply_url": "https://www.shaip.com",
+      "type": "AI data vendor",
+      "kenya": "eligible",
+      "pay": "Varies by project",
+      "quality": 87,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text"
+      ],
+      "coverage_count": 4,
+      "why": "Full multimodal data shop: image, video, audio/speech, and text across 65+ languages, with strong African-language coverage.",
+      "coverage_note": "Image, video, audio/speech, and text. 3D boxes exist, but LiDAR-first work is not advertised as a core track.",
+      "kenya_note": "120+ countries and 100+ languages; project-based contributor network.",
+      "evidence": "https://www.shaip.com/training-data/",
+      "caveat": "Project-based vendor work; not a self-serve job board with public rates."
+    },
+    {
+      "rank": 9,
+      "name": "YPAI",
+      "url": "https://freelancer.ypai.ai/jobs/",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/video-annotator-ke",
+      "type": "Kenya freelance platform",
+      "kenya": "eligible",
+      "pay": "KES 800–1,200/hr; paid every 2 weeks",
+      "quality": 86,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text"
+      ],
+      "coverage_count": 4,
+      "why": "Kenya-only freelance pool with transparent hourly pay and image, video, audio, and text projects.",
+      "coverage_note": "Image, video, audio, and text. No 3D/LiDAR track advertised.",
+      "kenya_note": "Remote Kenya; applications open; PayPal, Wise, or bank transfer; no fees.",
+      "evidence": "https://freelancer.ypai.ai/jobs/openings/data-annotator-ke",
+      "caveat": "Project work has gaps; paid after approved work; no CV required."
+    },
+    {
+      "rank": 10,
+      "name": "BLEND Localization",
+      "url": "https://talents.getblend.com",
+      "apply_url": "https://talents.getblend.com",
+      "type": "Localization / AI data",
+      "kenya": "eligible",
+      "pay": "Not published; confirm per project",
+      "quality": 84,
+      "annotation_types": [
+        "video",
+        "image",
+        "audio",
+        "text"
+      ],
+      "coverage_count": 4,
+      "why": "Live video-data-annotation recruiter post with Kenyans confirmed eligible; global localization and AI-data company.",
+      "coverage_note": "Video, audio, text, and photo tagging. No 3D/LiDAR track.",
+      "kenya_note": "Recruiter confirmed “Can Kenyans apply?” → “Yes” on 29 Oct 2026.",
+      "evidence": "https://x.com/Klymen10ko/status/2115150632659390702",
+      "caveat": "Pay not published; confirm rate, project length, and payment terms before a long assessment."
+    }
+  ]
+}

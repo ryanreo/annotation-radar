@@ -1,0 +1,901 @@
+{
+  "platforms": [
+    {
+      "name": "micro1",
+      "url": "https://www.micro1.ai/jobs",
+      "type": "platform",
+      "focus": "AI training, annotation, expert evaluation, coding",
+      "kenya": "eligible",
+      "kenya_note": "Kenya is not on micro1's excluded-country list. High volume of Kenya-eligible roles.",
+      "pay": "$6–$300/hr depending on role",
+      "notes": "Entry-level data annotation ~$6–8/hr; video annotation ~$8–10/hr; expert roles much higher. AI interviewer, paid via Deel.",
+      "tags": [
+        "ai-training",
+        "annotation",
+        "video",
+        "expert"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://aitrainer.work/guides/ai-training-jobs-kenya-review"
+    },
+    {
+      "name": "Turing",
+      "url": "https://work.turing.com",
+      "type": "platform",
+      "focus": "Software engineering, STEM, AI training",
+      "kenya": "eligible",
+      "kenya_note": "Kenyan applicants are accepted; most roles are technical.",
+      "pay": "Not published; often $20–$120/hr equivalent",
+      "notes": "Skills assessment and interview. Less video/annotation-specific than micro1.",
+      "tags": [
+        "ai-training",
+        "coding",
+        "stem"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://aitrainer.work/guides/ai-training-jobs-kenya-review"
+    },
+    {
+      "name": "Ethos",
+      "url": "https://agent.askethos.com",
+      "type": "platform",
+      "focus": "Senior expert evaluation and AI training",
+      "kenya": "eligible",
+      "kenya_note": "Kenyan applicants are accepted for expert roles.",
+      "pay": "$35–$225/hr",
+      "notes": "Best for experienced professionals; rate shown on every listing.",
+      "tags": [
+        "ai-training",
+        "expert"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://aitrainer.work/guides/ai-training-jobs-kenya-review"
+    },
+    {
+      "name": "SME Careers (SuperAnnotate)",
+      "url": "https://sme.careers",
+      "type": "platform",
+      "focus": "Subject-matter expert and language AI training",
+      "kenya": "eligible",
+      "kenya_note": "Hires in nearly 90 countries, including Kenya. Weekly pay through Deel.",
+      "pay": "Up to $150/hr; median ceiling around $47.5/hr",
+      "notes": "AI video interview, profile review, then project matching. Matching can take weeks.",
+      "tags": [
+        "ai-training",
+        "annotation",
+        "expert",
+        "languages"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://aitrainer.work/guides/sme-careers-review"
+    },
+    {
+      "name": "Alignerr",
+      "url": "https://alignerr.com",
+      "type": "platform",
+      "focus": "AI evaluation, coding, writing, annotation",
+      "kenya": "eligible",
+      "kenya_note": "Open worldwide; no Kenya exclusion found. Fewer current listings.",
+      "pay": "$15–$50/hr",
+      "notes": "Labelbox-backed. Skill assessments unlock projects; weekly pay.",
+      "tags": [
+        "ai-training",
+        "annotation",
+        "evaluation"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://aitrainer.work/guides/ai-training-jobs-kenya-review"
+    },
+    {
+      "name": "Outlier AI",
+      "url": "https://outlier.ai",
+      "type": "platform",
+      "focus": "LLM evaluation, prompt writing, coding, STEM",
+      "kenya": "eligible",
+      "kenya_note": "100+ countries; only sanctioned countries are excluded.",
+      "pay": "$10–$100+/hr",
+      "notes": "Weekly pay, $1 minimum. Work volume is inconsistent; account suspensions reported.",
+      "tags": [
+        "ai-training",
+        "llm",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Appen",
+      "url": "https://appen.com",
+      "type": "platform",
+      "focus": "Data annotation, search evaluation, language projects",
+      "kenya": "eligible",
+      "kenya_note": "200+ countries; active work in 170+ countries.",
+      "pay": "Varies by project; often $3–$20/hr",
+      "notes": "Long-standing data company; project availability varies and payment delays have been reported.",
+      "tags": [
+        "annotation",
+        "global",
+        "language"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Appen DataForce",
+      "url": "https://dataforce.com",
+      "type": "platform",
+      "focus": "AI data collection and annotation",
+      "kenya": "eligible",
+      "kenya_note": "200+ countries.",
+      "pay": "Varies by project",
+      "notes": "Appen's community arm; often language and audio projects.",
+      "tags": [
+        "annotation",
+        "audio",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "OneForma",
+      "url": "https://www.oneforma.com",
+      "type": "platform",
+      "focus": "Search evaluation, translation, annotation",
+      "kenya": "eligible",
+      "kenya_note": "100+ countries.",
+      "pay": "Varies by project",
+      "notes": "Centific-owned platform; application and project availability vary.",
+      "tags": [
+        "annotation",
+        "language",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "TELUS Digital AI Community",
+      "url": "https://www.telusdigital.com/ai-community",
+      "type": "platform",
+      "focus": "Search rating, AI data annotation, language",
+      "kenya": "likely",
+      "kenya_note": "50+ countries; some projects require residence in a specific country. Check each listing.",
+      "pay": "Varies; often $8–$20/hr",
+      "notes": "Former Lionbridge AI community. Rater and linguist projects.",
+      "tags": [
+        "annotation",
+        "language",
+        "rating"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Welocalize",
+      "url": "https://www.welocalize.com/careers",
+      "type": "platform",
+      "focus": "Language, search evaluation, AI data",
+      "kenya": "likely",
+      "kenya_note": "Global, 250+ languages; project-level country restrictions vary.",
+      "pay": "Varies by project",
+      "notes": "Strong fit for Swahili and English language work.",
+      "tags": [
+        "language",
+        "annotation",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Shaip",
+      "url": "https://www.shaip.com",
+      "type": "platform",
+      "focus": "Voice, audio, text, image annotation",
+      "kenya": "eligible",
+      "kenya_note": "120+ countries and 100+ languages.",
+      "pay": "Varies by project",
+      "notes": "Good for audio/voice data and African-language projects.",
+      "tags": [
+        "audio",
+        "annotation",
+        "languages"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "CloudFactory",
+      "url": "https://www.cloudfactory.com/careers",
+      "type": "company",
+      "focus": "Managed data annotation and AI data operations",
+      "kenya": "eligible",
+      "kenya_note": "Operates in Kenya, Nepal, the Philippines, and Colombia.",
+      "pay": "Local monthly salary",
+      "notes": "More employment-like than gig work; roles vary by location.",
+      "tags": [
+        "annotation",
+        "kenya",
+        "employment"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Sama",
+      "url": "https://www.sama.com/careers",
+      "type": "company",
+      "focus": "Image, video, and text annotation for AI",
+      "kenya": "eligible",
+      "kenya_note": "Kenya and Uganda operations.",
+      "pay": "Local market salary",
+      "notes": "Nairobi-based work; not a global remote platform. Check current roles.",
+      "tags": [
+        "annotation",
+        "kenya",
+        "employment"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Digital Divide Data (DDD)",
+      "url": "https://www.digitaldividedata.com/careers",
+      "type": "company",
+      "focus": "Data labeling, digitization, AI data services",
+      "kenya": "eligible",
+      "kenya_note": "Has Kenya operations and has posted AV/ADAS data labeler roles.",
+      "pay": "Local salary",
+      "notes": "Check SmartRecruiters/Digital Divide Data for current Kenya roles.",
+      "tags": [
+        "annotation",
+        "kenya",
+        "employment"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://jobs.smartrecruiters.com/DigitalDivideData"
+    },
+    {
+      "name": "Remotasks",
+      "url": "https://site.remotasks.com/home/africa",
+      "type": "platform",
+      "focus": "Image, LiDAR, video, and audio annotation",
+      "kenya": "eligible",
+      "kenya_note": "Africa page is live and Kenya is explicitly featured.",
+      "pay": "Per accepted task; low entry rates",
+      "notes": "Scale AI-linked. Good for learning annotation tools; pay is task-based and can be low.",
+      "tags": [
+        "annotation",
+        "video",
+        "lidar",
+        "kenya"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://site.remotasks.com/home/africa"
+    },
+    {
+      "name": "Toloka",
+      "url": "https://toloka.ai",
+      "type": "platform",
+      "focus": "Microtasks, data labeling, AI training",
+      "kenya": "eligible",
+      "kenya_note": "100+ countries.",
+      "pay": "$3–$20/hr typical",
+      "notes": "Instant access; task quality and availability vary.",
+      "tags": [
+        "microtasks",
+        "annotation",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Clickworker",
+      "url": "https://www.clickworker.com",
+      "type": "platform",
+      "focus": "Microtasks, text creation, data categorization",
+      "kenya": "eligible",
+      "kenya_note": "150+ countries.",
+      "pay": "$1–$12/hr typical",
+      "notes": "Beginner-friendly microtasks; not video-annotation-specific.",
+      "tags": [
+        "microtasks",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Microworkers",
+      "url": "https://www.microworkers.com",
+      "type": "platform",
+      "focus": "Microtasks and small data jobs",
+      "kenya": "eligible",
+      "kenya_note": "120+ countries.",
+      "pay": "$0.01–$5/task",
+      "notes": "Use as a fallback, not a primary income source.",
+      "tags": [
+        "microtasks",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Hive Micro",
+      "url": "https://thehive.ai",
+      "type": "platform",
+      "focus": "Image and text annotation microtasks",
+      "kenya": "eligible",
+      "kenya_note": "120+ countries.",
+      "pay": "Per task; low",
+      "notes": "High-volume microtasks. Verify current signup availability.",
+      "tags": [
+        "microtasks",
+        "annotation",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Premise",
+      "url": "https://www.premise.com",
+      "type": "platform",
+      "focus": "Field data collection and image tasks",
+      "kenya": "eligible",
+      "kenya_note": "140+ countries.",
+      "pay": "Per task",
+      "notes": "Mostly mobile field tasks; not a desk-based annotation platform.",
+      "tags": [
+        "data-collection",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "TranscribeMe",
+      "url": "https://www.transcribeme.com",
+      "type": "platform",
+      "focus": "Transcription and audio annotation",
+      "kenya": "eligible",
+      "kenya_note": "100+ countries.",
+      "pay": "Per audio hour; entry rates are low",
+      "notes": "Good transcription practice; not video annotation.",
+      "tags": [
+        "transcription",
+        "audio",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Gengo (TransPerfect)",
+      "url": "https://gengo.com",
+      "type": "platform",
+      "focus": "Translation and language data",
+      "kenya": "eligible",
+      "kenya_note": "Global, 100+ countries.",
+      "pay": "Per word",
+      "notes": "Swahili/English language work; not visual annotation.",
+      "tags": [
+        "language",
+        "translation",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "RWS Group",
+      "url": "https://www.rws.com/careers",
+      "type": "company",
+      "focus": "Language, localization, AI data",
+      "kenya": "eligible",
+      "kenya_note": "Global; has Kenya-based language/data projects.",
+      "pay": "Varies",
+      "notes": "Large language-services company; check project-based roles.",
+      "tags": [
+        "language",
+        "annotation",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Centaur Labs",
+      "url": "https://www.centaurlabs.com",
+      "type": "platform",
+      "focus": "Medical image and expert annotation",
+      "kenya": "likely",
+      "kenya_note": "50+ countries; medical credentials often required.",
+      "pay": "Per case/task",
+      "notes": "Only relevant if you have medical/clinical expertise.",
+      "tags": [
+        "medical",
+        "annotation",
+        "expert"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "SpeechOcean",
+      "url": "https://en.speechocean.com",
+      "type": "platform",
+      "focus": "Speech, voice, and language data",
+      "kenya": "eligible",
+      "kenya_note": "China, Southeast Asia, and Africa.",
+      "pay": "Per task/project",
+      "notes": "Voice recording and language data; project-based.",
+      "tags": [
+        "audio",
+        "language",
+        "africa"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Ajira Digital",
+      "url": "https://ajira.go.ke",
+      "type": "platform",
+      "focus": "Kenyan digital work training and job matching",
+      "kenya": "eligible",
+      "kenya_note": "Kenya government-backed initiative for Kenyan youth.",
+      "pay": "Varies",
+      "notes": "Training and entry-level digital work pathways; useful if you are new to online work.",
+      "tags": [
+        "kenya",
+        "training",
+        "entry-level"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Fiverr",
+      "url": "https://www.fiverr.com",
+      "type": "marketplace",
+      "focus": "Freelance services, including annotation and transcription",
+      "kenya": "eligible",
+      "kenya_note": "Global marketplace.",
+      "pay": "Self-set",
+      "notes": "You sell a service; not a managed annotation queue.",
+      "tags": [
+        "freelance",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Upwork",
+      "url": "https://www.upwork.com",
+      "type": "marketplace",
+      "focus": "Freelance AI data, transcription, annotation",
+      "kenya": "eligible",
+      "kenya_note": "Global marketplace; payment methods vary.",
+      "pay": "Self-set / client-set",
+      "notes": "Good for direct clients; requires profile and proposals.",
+      "tags": [
+        "freelance",
+        "global"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "DataAnnotation.tech",
+      "url": "https://www.dataannotation.tech",
+      "type": "platform",
+      "focus": "LLM evaluation and coding/writing tasks",
+      "kenya": "restricted",
+      "kenya_note": "US, UK, Canada, Australia, and New Zealand only.",
+      "pay": "$20–$100/hr",
+      "notes": "High pay but not available to Kenyan applicants.",
+      "tags": [
+        "ai-training",
+        "restricted"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Mercor",
+      "url": "https://work.mercor.com",
+      "type": "platform",
+      "focus": "Expert AI training and evaluation",
+      "kenya": "restricted",
+      "kenya_note": "Kenya is not on Mercor's supported-countries list.",
+      "pay": "$20–$400/hr",
+      "notes": "High pay, but the country restriction rules out most Kenyan applicants.",
+      "tags": [
+        "ai-training",
+        "expert",
+        "restricted"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://labelingjobs.net/guides/ai-training-jobs-in-kenya-pay-platforms-and-requirements"
+    },
+    {
+      "name": "Handshake AI",
+      "url": "https://joinhandshake.com/ai",
+      "type": "platform",
+      "focus": "AI training fellowship",
+      "kenya": "restricted",
+      "kenya_note": "Open signup is US-based; international participation is invite-only.",
+      "pay": "Hourly; varies",
+      "notes": "Strong for US students; not an open path from Kenya.",
+      "tags": [
+        "ai-training",
+        "restricted"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://digino.org/ai-training-jobs/handshake-ai-trainer/"
+    },
+    {
+      "name": "Surge AI",
+      "url": "https://www.surgehq.ai",
+      "type": "platform",
+      "focus": "Expert AI data and safety evaluation",
+      "kenya": "invite",
+      "kenya_note": "Global in principle, but invite-only via LinkedIn.",
+      "pay": "$15–$35+/hr",
+      "notes": "Do not wait for this as your first platform.",
+      "tags": [
+        "ai-training",
+        "invite"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Scale AI RLHF",
+      "url": "https://scale.com/rlhf",
+      "type": "platform",
+      "focus": "RLHF and AI evaluation",
+      "kenya": "restricted",
+      "kenya_note": "USA only for the direct RLHF program.",
+      "pay": "Varies",
+      "notes": "Use Outlier (Scale-owned) for global access instead.",
+      "tags": [
+        "ai-training",
+        "restricted"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Rev",
+      "url": "https://www.rev.com/freelancers",
+      "type": "platform",
+      "focus": "Transcription and captioning",
+      "kenya": "restricted",
+      "kenya_note": "English-speaking countries only: US, UK, Canada, Australia, New Zealand.",
+      "pay": "Per audio minute",
+      "notes": "Not available to Kenyan applicants.",
+      "tags": [
+        "transcription",
+        "restricted"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Verbit",
+      "url": "https://verbit.ai/careers",
+      "type": "company",
+      "focus": "Transcription, captioning, audio description",
+      "kenya": "unclear",
+      "kenya_note": "About 20 countries; confirm Kenya availability for each role.",
+      "pay": "Varies",
+      "notes": "Worth checking for transcription/audio-description work.",
+      "tags": [
+        "transcription",
+        "audio",
+        "unclear"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Prolific",
+      "url": "https://www.prolific.com",
+      "type": "platform",
+      "focus": "Research participation and AI feedback",
+      "kenya": "unclear",
+      "kenya_note": "About 50 countries supported; confirm Kenya eligibility before applying.",
+      "pay": "$8–$15/hr typical",
+      "notes": "Not a dedicated annotation platform.",
+      "tags": [
+        "research",
+        "unclear"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "UserTesting",
+      "url": "https://www.usertesting.com/get-paid-to-test",
+      "type": "platform",
+      "focus": "Website/app usability testing",
+      "kenya": "restricted",
+      "kenya_note": "About 30 countries; Kenya is not a primary market.",
+      "pay": "$10/test typical",
+      "notes": "Not annotation, but adjacent visual-review work.",
+      "tags": [
+        "testing",
+        "restricted"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Amazon Mechanical Turk",
+      "url": "https://www.mturk.com",
+      "type": "platform",
+      "focus": "Microtasks, data labeling, surveys",
+      "kenya": "limited",
+      "kenya_note": "190+ countries, but payout and requester access are limited.",
+      "pay": "Per task; low",
+      "notes": "Not a reliable primary income source from Kenya.",
+      "tags": [
+        "microtasks",
+        "limited"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Invisible Technologies",
+      "url": "https://www.inv.tech/careers",
+      "type": "company",
+      "focus": "AI data operations and annotation",
+      "kenya": "unclear",
+      "kenya_note": "Primary focus countries are Philippines, Venezuela, Ukraine, India, Nigeria. Check Kenya roles.",
+      "pay": "$5–$15/hr typical",
+      "notes": "Managed operations; project-based.",
+      "tags": [
+        "annotation",
+        "unclear"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "iMerit",
+      "url": "https://imerit.net/careers",
+      "type": "company",
+      "focus": "Image, video, LiDAR, and text annotation",
+      "kenya": "unclear",
+      "kenya_note": "India primarily; check for Kenya-based or remote roles.",
+      "pay": "Local salary",
+      "notes": "Enterprise annotation; not a global gig platform.",
+      "tags": [
+        "annotation",
+        "unclear"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://github.com/do-work97/AI-Training-Job-sites"
+    },
+    {
+      "name": "Techstars Job Board",
+      "url": "https://jobs.techstars.com/jobs",
+      "type": "job_board",
+      "focus": "Startup jobs, including annotation and AI data roles",
+      "kenya": "likely",
+      "kenya_note": "Depends on the startup; use the location/eligibility text in each listing.",
+      "pay": "Varies",
+      "notes": "Where the Beatpulse Video Annotator contractor role is listed.",
+      "tags": [
+        "job-board",
+        "startups"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://jobs.techstars.com/jobs?q=annotator"
+    },
+    {
+      "name": "Himalayas",
+      "url": "https://himalayas.app/jobs",
+      "type": "job_board",
+      "focus": "Remote jobs with location restrictions",
+      "kenya": "likely",
+      "kenya_note": "Filter by location restrictions; many roles are worldwide.",
+      "pay": "Varies",
+      "notes": "Good for remote AI/data roles and company research.",
+      "tags": [
+        "job-board",
+        "remote"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://himalayas.app/jobs"
+    },
+    {
+      "name": "freehire",
+      "url": "https://freehire.me",
+      "type": "job_board",
+      "focus": "3M+ jobs indexed from company ATS boards",
+      "kenya": "eligible",
+      "kenya_note": "Supports countries=ke filter in its API and UI.",
+      "pay": "Varies",
+      "notes": "Primary live source for this radar; keyless API.",
+      "tags": [
+        "job-board",
+        "api"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://freehire.me/docs/api"
+    },
+    {
+      "name": "aitrainer.work — Kenya",
+      "url": "https://aitrainer.work/jobs/kenya",
+      "type": "job_board",
+      "focus": "AI training jobs open to Kenyan applicants",
+      "kenya": "eligible",
+      "kenya_note": "Dedicated Kenya-filtered board.",
+      "pay": "Varies",
+      "notes": "Primary Kenya-specific source for this radar.",
+      "tags": [
+        "job-board",
+        "kenya",
+        "ai-training"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://aitrainer.work/jobs/kenya"
+    },
+    {
+      "name": "Labeling Jobs",
+      "url": "https://labelingjobs.net/jobs",
+      "type": "job_board",
+      "focus": "AI training and data annotation jobs",
+      "kenya": "likely",
+      "kenya_note": "Many listings are country-restricted; read each card.",
+      "pay": "Varies",
+      "notes": "Good for market research and platform discovery.",
+      "tags": [
+        "job-board",
+        "annotation"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://labelingjobs.net/guides/ai-training-jobs-in-kenya-pay-platforms-and-requirements"
+    },
+    {
+      "name": "BrighterMonday Kenya",
+      "url": "https://www.brightermonday.co.ke",
+      "type": "job_board",
+      "focus": "Kenyan job market",
+      "kenya": "eligible",
+      "kenya_note": "Kenyan job board; search for data annotation, transcription, AI.",
+      "pay": "Local salary",
+      "notes": "Good for local/on-site roles at Sama, CloudFactory, DDD, etc.",
+      "tags": [
+        "job-board",
+        "kenya"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://www.brightermonday.co.ke"
+    },
+    {
+      "name": "MyJobMag Kenya",
+      "url": "https://www.myjobmag.co.ke",
+      "type": "job_board",
+      "focus": "Kenyan job market",
+      "kenya": "eligible",
+      "kenya_note": "Kenyan job board.",
+      "pay": "Local salary",
+      "notes": "Search weekly for annotation, AI, transcription, and data roles.",
+      "tags": [
+        "job-board",
+        "kenya"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://www.myjobmag.co.ke"
+    },
+    {
+      "name": "Fuzu",
+      "url": "https://www.fuzu.com",
+      "type": "job_board",
+      "focus": "African job market",
+      "kenya": "eligible",
+      "kenya_note": "Kenya and East Africa listings.",
+      "pay": "Local salary",
+      "notes": "Good for local employment roles.",
+      "tags": [
+        "job-board",
+        "kenya",
+        "africa"
+      ],
+      "last_verified": "2026-10-29",
+      "evidence": "https://www.fuzu.com"
+    }
+  ],
+  "meta": {
+    "app": "Annotation Radar",
+    "version": "0.1.0",
+    "generated_at": "2026-10-29T14:55:49+00:00",
+    "stats": {
+      "total": 59,
+      "kenya": 7,
+      "strict_kenya": 4,
+      "new": 59,
+      "new_kenya": 7,
+      "sources": 6,
+      "last_run": {
+        "id": 8,
+        "started_at": "2026-10-29T14:32:52+00:00",
+        "finished_at": "2026-10-29T14:32:55+00:00",
+        "source": "arbeitnow",
+        "found": 40,
+        "relevant": 0,
+        "new_jobs": 0,
+        "errors": "[]"
+      }
+    },
+    "sources": [
+      {
+        "source": "freehire",
+        "count": 28
+      },
+      {
+        "source": "techstars",
+        "count": 22
+      },
+      {
+        "source": "aitrainer",
+        "count": 5
+      },
+      {
+        "source": "jobicy",
+        "count": 2
+      },
+      {
+        "source": "remoteok",
+        "count": 1
+      },
+      {
+        "source": "remotive",
+        "count": 1
+      }
+    ],
+    "categories": [
+      {
+        "category": "llm",
+        "count": 29
+      },
+      {
+        "category": "general",
+        "count": 15
+      },
+      {
+        "category": "audio",
+        "count": 7
+      },
+      {
+        "category": "image",
+        "count": 6
+      },
+      {
+        "category": "video",
+        "count": 2
+      }
+    ],
+    "platform_count": 49,
+    "platforms_verified": "2026-10-29",
+    "shortlist_count": 10,
+    "annotation_types": [
+      "video",
+      "image",
+      "audio",
+      "text",
+      "3d",
+      "multimodal"
+    ],
+    "disclaimer": "Kenya eligibility is a heuristic from the job text and source metadata. Always confirm the country requirement in the application."
+  }
+}

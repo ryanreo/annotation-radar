@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+scan-*.log
+digest.md
+data/radar.db
+data/radar.db-shm
+data/radar.db-wal

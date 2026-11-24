@@ -1,0 +1,3 @@
+# Optional browser / anti-bot backend for JS-heavy career pages.
+# The core scanner works without this.
+scrapling>=0.3

@@ -1,0 +1,2 @@
+# Annotation Radar has no required third-party dependencies.
+# It runs on Python 3.10+ with the standard library only.

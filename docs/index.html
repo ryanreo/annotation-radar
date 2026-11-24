@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1117" />
+    <title>Annotation Radar — Kenya-first AI data work</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="site-header">
+      <a class="brand" href="./">
+        <span class="brand-mark">AR</span>
+        <span>
+          <strong>Annotation Radar</strong>
+          <small>Kenya-first AI data work</small>
+        </span>
+      </a>
+      <div class="header-links">
+        <a href="#jobs">Jobs</a>
+        <a href="#shortlist">Top 10</a>
+        <a href="#platforms">Platforms</a>
+        <a href="https://github.com/ryanreo" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">VIDEO · IMAGE · AUDIO · TEXT</div>
+        <h1>Find the work.<br /><span>Skip the noise.</span></h1>
+        <p class="lede">
+          A live radar for annotation, transcription, and AI-training jobs —
+          scored for relevance and Kenyan eligibility, with new roles surfaced first.
+        </p>
+        <div class="hero-actions">
+          <button class="button primary" data-preset="new-kenya">New + Kenya</button>
+          <a class="button ghost" href="#shortlist">Top 10 sites</a>
+          <button class="button ghost" data-preset="all">Browse everything</button>
+        </div>
+        <div class="stats" id="stats"></div>
+      </section>
+
+      <section class="shortlist" id="shortlist">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">CURATED · EVERY ANNOTATION TYPE</div>
+            <h2>10 high-quality sites</h2>
+          </div>
+          <div class="updated" id="shortlist-updated">Loading…</div>
+        </div>
+        <p class="section-copy" id="shortlist-copy">
+          Every site covers at least four of six annotation families; five cover all six.
+          The shortlist as a whole covers video, image, audio, text, 3D/LiDAR, and multimodal work.
+        </p>
+        <div class="type-strip" id="type-strip"></div>
+        <div id="shortlist-list" class="shortlist-grid"></div>
+      </section>
+
+      <section class="workspace" id="jobs">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">LIVE BOARD</div>
+            <h2>Open roles</h2>
+          </div>
+          <div class="updated" id="updated">Loading…</div>
+        </div>
+
+        <div class="toolbar">
+          <label class="search">
+            <span>⌕</span>
+            <input id="search" type="search" placeholder="Search title, company, or skill…" autocomplete="off" />
+          </label>
+          <select id="source" aria-label="Source"><option value="">All sources</option></select>
+          <select id="category" aria-label="Category">
+            <option value="">All categories</option>
+            <option value="video">Video</option>
+            <option value="image">Image</option>
+            <option value="audio">Audio / transcription</option>
+            <option value="llm">LLM / AI training</option>
+            <option value="general">General annotation</option>
+          </select>
+          <select id="eligibility" aria-label="Kenya eligibility">
+            <option value="">Any eligibility</option>
+            <option value="kenya">Kenya + likely</option>
+            <option value="strict">Kenya explicit</option>
+          </select>
+          <select id="sort" aria-label="Sort">
+            <option value="newest">Newest</option>
+            <option value="fit">Best fit</option>
+            <option value="score">Kenya score</option>
+            <option value="company">Company</option>
+          </select>
+          <label class="toggle">
+            <input id="newOnly" type="checkbox" />
+            <span>New only</span>
+          </label>
+        </div>
+
+        <div class="quick-filters">
+          <button class="chip" data-chip="new-kenya">✨ New + Kenya</button>
+          <button class="chip" data-chip="video">🎬 Video</button>
+          <button class="chip" data-chip="audio">🎙 Audio / transcription</button>
+          <button class="chip" data-chip="llm">🧠 AI training</button>
+          <button class="chip" data-chip="reset">Reset</button>
+        </div>
+
+        <div id="jobs-list" class="job-grid"></div>
+      </section>
+
+      <section class="platforms" id="platforms">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">PLATFORM DIRECTORY</div>
+            <h2>Where else to apply</h2>
+          </div>
+          <div class="updated" id="platform-verified">Curated · verify status before applying</div>
+        </div>
+        <p class="section-copy">
+          Platforms, job boards, and companies that hire annotation or AI-training work.
+          Status is a practical guide, not a legal guarantee — always confirm the country rule on the listing.
+        </p>
+        <div class="platform-filters">
+          <button class="chip" data-platform-filter="all">All</button>
+          <button class="chip" data-platform-filter="eligible">Kenya eligible</button>
+          <button class="chip" data-platform-filter="likely">Likely</button>
+          <button class="chip" data-platform-filter="restricted">Restricted</button>
+        </div>
+        <div id="platforms-list" class="platform-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>Annotation Radar</strong>
+        <span>Built for Ryan Eromosele Osagiede · Nairobi, Kenya · <a href="SHORTLIST.md">10-site shortlist</a> · <a href="RESEARCH.md">research notes</a></span>
+      </div>
+      <p>
+        Eligibility scores are heuristics based on the job text and public source metadata.
+        Verify every country requirement before applying. No scraping of LinkedIn, Indeed, or Glassdoor.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

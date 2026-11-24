@@ -1,0 +1,72 @@
+name: Scan and deploy Annotation Radar
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 06:00 and 18:00 UTC = 09:00 and 21:00 in Nairobi (UTC+3).
+    - cron: "0 6,18 * * *"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: annotation-radar
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install package
+        run: python -m pip install -e .
+
+      - name: Restore radar database
+        uses: actions/cache@v4
+        with:
+          path: data/radar.db
+          key: radar-db-${{ github.run_id }}
+          restore-keys: |
+            radar-db-
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Scan public job sources
+        run: python -m annotation_radar scan --limit 60
+
+      - name: Commit refreshed dashboard data
+        run: |
+          git config user.name "annotation-radar[bot]"
+          git config user.email "annotation-radar[bot]@users.noreply.github.com"
+          git add docs/data
+          if git diff --cached --quiet; then
+            echo "No new data."
+          else
+            git commit -m "chore: refresh radar data"
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

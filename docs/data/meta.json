@@ -1,0 +1,83 @@
+{
+  "app": "Annotation Radar",
+  "version": "0.1.0",
+  "generated_at": "2026-10-29T14:55:49+00:00",
+  "stats": {
+    "total": 59,
+    "kenya": 7,
+    "strict_kenya": 4,
+    "new": 59,
+    "new_kenya": 7,
+    "sources": 6,
+    "last_run": {
+      "id": 8,
+      "started_at": "2026-10-29T14:32:52+00:00",
+      "finished_at": "2026-10-29T14:32:55+00:00",
+      "source": "arbeitnow",
+      "found": 40,
+      "relevant": 0,
+      "new_jobs": 0,
+      "errors": "[]"
+    }
+  },
+  "sources": [
+    {
+      "source": "freehire",
+      "count": 28
+    },
+    {
+      "source": "techstars",
+      "count": 22
+    },
+    {
+      "source": "aitrainer",
+      "count": 5
+    },
+    {
+      "source": "jobicy",
+      "count": 2
+    },
+    {
+      "source": "remoteok",
+      "count": 1
+    },
+    {
+      "source": "remotive",
+      "count": 1
+    }
+  ],
+  "categories": [
+    {
+      "category": "llm",
+      "count": 29
+    },
+    {
+      "category": "general",
+      "count": 15
+    },
+    {
+      "category": "audio",
+      "count": 7
+    },
+    {
+      "category": "image",
+      "count": 6
+    },
+    {
+      "category": "video",
+      "count": 2
+    }
+  ],
+  "platform_count": 49,
+  "platforms_verified": "2026-10-29",
+  "shortlist_count": 10,
+  "annotation_types": [
+    "video",
+    "image",
+    "audio",
+    "text",
+    "3d",
+    "multimodal"
+  ],
+  "disclaimer": "Kenya eligibility is a heuristic from the job text and source metadata. Always confirm the country requirement in the application."
+}
