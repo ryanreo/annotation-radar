@@ -818,20 +818,20 @@
   "meta": {
     "app": "Annotation Radar",
     "version": "0.1.0",
-    "generated_at": "2026-10-29T14:55:49+00:00",
+    "generated_at": "2026-11-25T16:59:40+00:00",
     "stats": {
-      "total": 59,
-      "kenya": 7,
-      "strict_kenya": 4,
-      "new": 59,
-      "new_kenya": 7,
-      "sources": 6,
+      "total": 241,
+      "kenya": 95,
+      "strict_kenya": 84,
+      "new": 0,
+      "new_kenya": 0,
+      "sources": 5,
       "last_run": {
         "id": 8,
-        "started_at": "2026-10-29T14:32:52+00:00",
-        "finished_at": "2026-10-29T14:32:55+00:00",
+        "started_at": "2026-11-25T16:59:39+00:00",
+        "finished_at": "2026-11-25T16:59:39+00:00",
         "source": "arbeitnow",
-        "found": 40,
+        "found": 60,
         "relevant": 0,
         "new_jobs": 0,
         "errors": "[]"
@@ -840,49 +840,45 @@
     "sources": [
       {
         "source": "freehire",
-        "count": 28
+        "count": 208
       },
       {
         "source": "techstars",
-        "count": 22
+        "count": 23
       },
       {
         "source": "aitrainer",
-        "count": 5
+        "count": 4
       },
       {
         "source": "jobicy",
-        "count": 2
-      },
-      {
-        "source": "remoteok",
-        "count": 1
+        "count": 4
       },
       {
         "source": "remotive",
-        "count": 1
+        "count": 2
       }
     ],
     "categories": [
       {
         "category": "llm",
-        "count": 29
+        "count": 162
       },
       {
         "category": "general",
-        "count": 15
-      },
-      {
-        "category": "audio",
-        "count": 7
-      },
-      {
-        "category": "image",
-        "count": 6
+        "count": 35
       },
       {
         "category": "video",
-        "count": 2
+        "count": 17
+      },
+      {
+        "category": "image",
+        "count": 14
+      },
+      {
+        "category": "audio",
+        "count": 13
       }
     ],
     "platform_count": 49,
