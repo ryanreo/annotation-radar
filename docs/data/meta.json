@@ -1,18 +1,18 @@
 {
   "app": "Annotation Radar",
   "version": "0.1.0",
-  "generated_at": "2026-11-30T18:50:22+00:00",
+  "generated_at": "2026-12-02T01:49:21+00:00",
   "stats": {
-    "total": 321,
-    "kenya": 166,
-    "strict_kenya": 156,
+    "total": 354,
+    "kenya": 165,
+    "strict_kenya": 157,
     "new": 0,
     "new_kenya": 0,
     "sources": 5,
     "last_run": {
       "id": 8,
-      "started_at": "2026-11-30T18:50:21+00:00",
-      "finished_at": "2026-11-30T18:50:22+00:00",
+      "started_at": "2026-12-02T01:49:20+00:00",
+      "finished_at": "2026-12-02T01:49:21+00:00",
       "source": "arbeitnow",
       "found": 60,
       "relevant": 0,
@@ -23,29 +23,29 @@
   "sources": [
     {
       "source": "freehire",
-      "count": 288
+      "count": 323
     },
     {
       "source": "techstars",
-      "count": 23
+      "count": 24
     },
     {
       "source": "aitrainer",
       "count": 4
     },
     {
-      "source": "jobicy",
-      "count": 4
-    },
-    {
       "source": "remotive",
       "count": 2
+    },
+    {
+      "source": "remoteok",
+      "count": 1
     }
   ],
   "categories": [
     {
       "category": "llm",
-      "count": 205
+      "count": 235
     },
     {
       "category": "general",
@@ -53,7 +53,7 @@
     },
     {
       "category": "audio",
-      "count": 35
+      "count": 37
     },
     {
       "category": "image",
@@ -61,7 +61,7 @@
     },
     {
       "category": "video",
-      "count": 18
+      "count": 19
     }
   ],
   "platform_count": 49,
