@@ -1,7 +1,7 @@
 {
   "app": "Annotation Radar",
   "version": "0.1.0",
-  "generated_at": "2026-12-07T00:01:22+00:00",
+  "generated_at": "2026-12-07T18:54:03+00:00",
   "stats": {
     "total": 315,
     "kenya": 166,
@@ -11,8 +11,8 @@
     "sources": 4,
     "last_run": {
       "id": 8,
-      "started_at": "2026-12-07T00:01:21+00:00",
-      "finished_at": "2026-12-07T00:01:21+00:00",
+      "started_at": "2026-12-07T18:54:03+00:00",
+      "finished_at": "2026-12-07T18:54:03+00:00",
       "source": "arbeitnow",
       "found": 60,
       "relevant": 0,
@@ -45,7 +45,7 @@
     },
     {
       "category": "general",
-      "count": 41
+      "count": 42
     },
     {
       "category": "audio",
@@ -57,7 +57,7 @@
     },
     {
       "category": "video",
-      "count": 16
+      "count": 15
     }
   ],
   "platform_count": 49,
