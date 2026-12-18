@@ -1,18 +1,18 @@
 {
   "app": "Annotation Radar",
   "version": "0.1.0",
-  "generated_at": "2026-12-18T12:18:47+00:00",
+  "generated_at": "2026-12-18T21:45:03+00:00",
   "stats": {
-    "total": 230,
-    "kenya": 78,
-    "strict_kenya": 68,
+    "total": 229,
+    "kenya": 76,
+    "strict_kenya": 67,
     "new": 0,
     "new_kenya": 0,
     "sources": 4,
     "last_run": {
       "id": 8,
-      "started_at": "2026-12-18T12:18:46+00:00",
-      "finished_at": "2026-12-18T12:18:47+00:00",
+      "started_at": "2026-12-18T21:45:03+00:00",
+      "finished_at": "2026-12-18T21:45:03+00:00",
       "source": "arbeitnow",
       "found": 60,
       "relevant": 0,
@@ -30,8 +30,8 @@
       "count": 23
     },
     {
-      "source": "himalayas",
-      "count": 2
+      "source": "jobicy",
+      "count": 1
     },
     {
       "source": "remotive",
@@ -45,11 +45,11 @@
     },
     {
       "category": "general",
-      "count": 52
+      "count": 53
     },
     {
       "category": "audio",
-      "count": 40
+      "count": 38
     },
     {
       "category": "video",
