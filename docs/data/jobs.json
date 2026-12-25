@@ -132,7 +132,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt, Ghana, Nigeria, Rwanda, Tanzania, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7cfb17b7dc00a1b20994"
     },
@@ -170,7 +170,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "3843cce5ae01ee0dc52b"
     },
@@ -206,7 +206,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United Kingdom, United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "774d8be01e87230cab05"
     },
@@ -340,7 +340,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt, Ghana, Nigeria, Rwanda, Tanzania, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "749d12fe76ef6c11079f"
     },
@@ -374,7 +374,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cc47ffaa31ad3ca09f00"
     },
@@ -511,7 +511,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt, Ghana, Nigeria, Rwanda, Tanzania, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "e4779e2934414a7cc34b"
     },
@@ -648,7 +648,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt, Ghana, Nigeria, Rwanda, Tanzania, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "050b254fbccabd0175b1"
     },
@@ -717,7 +717,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Austria, Belgium, Bulgaria, Switzerland, CY, Czechia, Germany, Denmark, Estonia, Spain, Finland, France, Greece, Croatia, Hungary, Ireland, IS, Italy, LI, Lithuania, Luxembourg, Latvia, MT, Netherlands, Norway, Poland, Portugal, Romania, Sweden, Slovenia, Slovakia.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "5456fe938d1dc8e688df"
     },
@@ -760,7 +760,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "51802e6fdf92c4a02175"
     },
@@ -796,7 +796,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "dc009354fb6103258153"
     },
@@ -831,7 +831,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f29ab5a9947297927d59"
     },
@@ -866,7 +866,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7a814f30f5ebfc8b365d"
     },
@@ -902,7 +902,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Ethiopia but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "4d121685f1db736cdba1"
     },
@@ -937,7 +937,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "18630b779a6563279cf4"
     },
@@ -973,7 +973,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "a4f6adf2525c5fc78250"
     },
@@ -1008,7 +1008,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Uganda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "65f5e7a78e131d9aa5a8"
     },
@@ -1045,7 +1045,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "ceb40e73b7d7cde11ebc"
     },
@@ -1091,7 +1091,7 @@
       "kenya_label": "Restricted",
       "kenya_reason": "The posting contains an explicit country restriction.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0fe6c522b9a4aff863fd"
     },
@@ -1124,7 +1124,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "678ead9531718a229b92"
     },
@@ -1159,7 +1159,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: SN.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "83f33fbb72737c158901"
     },
@@ -1196,7 +1196,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States, ZW.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "944b6f44465447aa7f22"
     },
@@ -1233,7 +1233,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: AO, United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2a8b1460c1c21390cdd7"
     },
@@ -1270,7 +1270,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: AO, United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "ec55af21bef50eac8731"
     },
@@ -1305,7 +1305,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Ethiopia but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "977e24fb9dc674652cff"
     },
@@ -1342,7 +1342,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b91535df7068ad8d54ed"
     },
@@ -1380,7 +1380,7 @@
       "kenya_label": "Restricted",
       "kenya_reason": "The posting contains an explicit country restriction.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "daae35524bfb1d18126f"
     },
@@ -1416,7 +1416,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cd9cf3790e9d78676fc9"
     },
@@ -1452,7 +1452,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Switzerland.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "34b7917a2b8a867f43e5"
     },
@@ -1490,7 +1490,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: VN.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "a64ea037c156049df0f1"
     },
@@ -1527,7 +1527,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "957a61596b494e326454"
     },
@@ -1571,7 +1571,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Argentina, Brazil, CL, Colombia, Indonesia, Malaysia, Philippines.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7137f573879409f6ff4a"
     },
@@ -1606,7 +1606,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "957f9dc94ba107c09897"
     },
@@ -1655,7 +1655,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "8ed7624dcbcee572b3bd"
     },
@@ -1692,7 +1692,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "5d09306f7b11e0b414b5"
     },
@@ -1732,7 +1732,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c141422348dd754e9c08"
     },
@@ -1769,7 +1769,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Philippines.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "551d8bff1972fe9bed64"
     },
@@ -1805,7 +1805,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Uganda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "18c4821517901e255692"
     },
@@ -1839,7 +1839,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "3524da56c1cd327acb4e"
     },
@@ -1881,7 +1881,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cf9e1c2a96e0166024c6"
     },
@@ -1924,7 +1924,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "a2b0e8345ec77142b7e1"
     },
@@ -1968,7 +1968,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "812903f292fef276ddee"
     },
@@ -2010,7 +2010,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cb4d8137b09a4e4a1e81"
     },
@@ -2048,7 +2048,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "51674737778f29a3884b"
     },
@@ -2085,7 +2085,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "8bf325390f3a7d496cd3"
     },
@@ -2130,7 +2130,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:25+00:00",
-      "last_seen": "2026-12-25T12:53:25+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7aa4db76c8ca45f4340b"
     },
@@ -2169,7 +2169,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "23dccf5c762e7e3d0ccd"
     },
@@ -2206,7 +2206,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: AD.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "8949fddf12b6b1d7c662"
     },
@@ -2256,7 +2256,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Argentina, Brazil, CL, Colombia, CR, DO, EC, HN, Mexico, PA, PE, PY, UY.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "999e6f3421ade642488a"
     },
@@ -2288,7 +2288,7 @@
       "kenya_label": "Remote — verify",
       "kenya_reason": "Marked remote, but no country or region is stated.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7f279a12e73a2fbe029b"
     },
@@ -2326,7 +2326,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "9e095166beb33a5468ba"
     },
@@ -2365,7 +2365,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "a24f768ed7738e32c716"
     },
@@ -2407,7 +2407,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "798e011e8cdedb9b3108"
     },
@@ -2445,7 +2445,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "13c6dcae060683c6d7cb"
     },
@@ -2478,7 +2478,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c419e65a3a92c42fc5f8"
     },
@@ -2514,7 +2514,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "bda4fd46c1f14ec17c56"
     },
@@ -2549,7 +2549,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Tanzania but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "08bb8033b5f4f4fbf3ad"
     },
@@ -2597,7 +2597,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "6f3b647fb359e0b8c8c4"
     },
@@ -2646,7 +2646,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "69a38dea210fccc64a8e"
     },
@@ -2680,7 +2680,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "01c88f97fbc2128c655e"
     },
@@ -2801,7 +2801,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "1419df3d6c91ea17c263"
     },
@@ -2834,7 +2834,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "8f19f16e3da90eb71d9e"
     },
@@ -2867,7 +2867,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d159879f7f73f702b219"
     },
@@ -2912,7 +2912,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "31e90129c65250d1a2f0"
     },
@@ -2953,7 +2953,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "ef01075ea9ec5c2aa6b8"
     },
@@ -3000,7 +3000,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: SN.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0a7f61c5e6494378ac2c"
     },
@@ -3123,7 +3123,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d25af014edfe954516ad"
     },
@@ -3160,7 +3160,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b9377784d1c30d3cf960"
     },
@@ -3203,7 +3203,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "3530e37c44989a5062c6"
     },
@@ -3242,7 +3242,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "32be9faf58d72765eee7"
     },
@@ -3290,7 +3290,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "581c7986afb0ca829545"
     },
@@ -3418,7 +3418,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "3a0fe3c4d5f5ca0e8bac"
     },
@@ -3456,7 +3456,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Pakistan.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0cd9e02be28d57a37076"
     },
@@ -3576,7 +3576,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2c33dff14eb70bace196"
     },
@@ -3696,7 +3696,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b2a6fee7a4e13b65ff25"
     },
@@ -3816,7 +3816,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "4ac2535951e52e144f63"
     },
@@ -3852,7 +3852,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Ethiopia but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "3db8f437ea7c3319a48e"
     },
@@ -3888,7 +3888,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Ethiopia but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "3c6deb8bf740bec83d7d"
     },
@@ -4008,7 +4008,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "9be97852d8439c696556"
     },
@@ -4161,7 +4161,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "da92a562fd079477e211"
     },
@@ -4316,7 +4316,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b6bb45d25fb6ae538b91"
     },
@@ -4436,7 +4436,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d24f8fd8d06557e644ee"
     },
@@ -4478,7 +4478,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "31e1c194ceb55f8a4864"
     },
@@ -4600,7 +4600,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "670c052d6ff58652a894"
     },
@@ -4635,7 +4635,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The location is worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "6f6fe0b3420dc47d003c"
     },
@@ -4670,7 +4670,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "94f61b8fb693c1cd0849"
     },
@@ -4707,7 +4707,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b83ca289327046036c12"
     },
@@ -4746,9 +4746,53 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c24df1f445017732f393"
+    },
+    {
+      "source": "freehire",
+      "source_id": "ai-training-specialist-python-developer-rise-data-labs-6vquu2lx",
+      "title": "AI Training Specialist - Python Developer",
+      "company": "Risedatalabs",
+      "location": "Manila, Philippines",
+      "description": "About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. About Rise Data Labs Rise Data Labs is a leading AI training and data annotation company that specializes in creating high-quality training data for artificial intelligence systems. We work with top AI companies and research institutions to improve machine learning models through expert human annotation and validation. Our team of domain specialists, subject matter experts, and quality assurance professionals work across various fields including economics, finance, psychology, computer science, business, mathematics, chemistry, physics, and engineering. We pride ourselves on our attention to detail, domain expertise, and commitment to Proficiency in Python and relevant libraries (e.g., Pandas, NumPy). Experience in data annotation and quality assurance processes. Strong attention to detail and accuracy in data handling. Ability to work independently and collaboratively in a fast-paced environment. Experience with machine learning frameworks (e.g., TensorFlow, PyTorch). Familiarity with various data types and formats. Prior experience in an AI training or data annotation role.",
+      "url": "https://freehire.me/jobs/ai-training-specialist-python-developer-rise-data-labs-6vquu2lx",
+      "apply_url": "",
+      "listing_url": "https://freehire.me/jobs/ai-training-specialist-python-developer-rise-data-labs-6vquu2lx",
+      "posted_at": "2026-11-23T02:24:16+00:00",
+      "salary": "",
+      "work_mode": "remote",
+      "countries": [
+        "ph",
+        "za"
+      ],
+      "regions": [
+        "africa",
+        "apac"
+      ],
+      "tags": [
+        "ai",
+        "data-annotation",
+        "machine-learning",
+        "numpy",
+        "pandas",
+        "python",
+        "pytorch",
+        "tensorflow",
+        "software_engineering",
+        "ai training",
+        "data annotation"
+      ],
+      "category": "llm",
+      "relevance": 42,
+      "kenya_score": 35,
+      "kenya_label": "Other African country",
+      "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
+      "first_seen": "2026-12-25T13:23:47+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
+      "is_new": true,
+      "id": "a6ce609f61c1acc311d8"
     },
     {
       "source": "freehire",
@@ -4783,7 +4827,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "4bd3e6df0587aa86eff7"
     },
@@ -4903,7 +4947,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0a99c9292de5795fe628"
     },
@@ -4947,7 +4991,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: China.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0de1f75b98a056f72fed"
     },
@@ -4989,7 +5033,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "09215664d6cbbfb0b3e8"
     },
@@ -5025,7 +5069,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cca0f80f03363cca2cae"
     },
@@ -5061,7 +5105,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7b822479f952918db473"
     },
@@ -5097,7 +5141,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Rwanda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "edd846e01ec9f408ab4f"
     },
@@ -5253,7 +5297,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "6f508412c815c4e87605"
     },
@@ -5287,7 +5331,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Uganda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "4990d53dfd96ed159296"
     },
@@ -5408,7 +5452,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "e7a24efbd326454bed5d"
     },
@@ -5448,7 +5492,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The description explicitly says worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d6efc828279847766ca3"
     },
@@ -5485,7 +5529,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The location is worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2022093442a3b1f98da6"
     },
@@ -5608,7 +5652,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2556753597020c2b3df4"
     },
@@ -5729,7 +5773,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "dbdfa07cc31e25c57e70"
     },
@@ -5767,7 +5811,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "8cc3c5b01638559fabe6"
     },
@@ -5805,7 +5849,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "bfe45aaa1760c92e31bf"
     },
@@ -5842,7 +5886,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "5466f69f82e6e9375d82"
     },
@@ -5963,7 +6007,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b00827024272f2f4361b"
     },
@@ -6118,7 +6162,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "9914f2dc379ab8d3abe8"
     },
@@ -6244,7 +6288,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "dfdd088fed1e083e709e"
     },
@@ -6370,7 +6414,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "acfdf149b8e1f92ee962"
     },
@@ -6496,7 +6540,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "471553c519eda7d99609"
     },
@@ -6622,7 +6666,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cffe31245ebf3289ae78"
     },
@@ -6748,7 +6792,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "fd574bf6c16a4f474afa"
     },
@@ -6832,7 +6876,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United Arab Emirates, AM, Australia, Bangladesh, BH, BN, China, HK, Indonesia, Israel, India, IQ, IR, JO, Japan, KG, KH, South Korea, KW, KZ, LA, LB, LK, MM, MN, MO, Malaysia, NP, New Zealand, OM, PF, Philippines, Pakistan, PS, QA, RU, Saudi Arabia, Singapore, TH, TJ, TM, Turkey, Taiwan, UZ, VN, YE.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d868294381c6977e6cab"
     },
@@ -6871,7 +6915,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cdd480be626a3e8a215e"
     },
@@ -6908,7 +6952,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "ac319c7f7204a81b64d8"
     },
@@ -7067,7 +7111,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d26aa655c93fd3a04b65"
     },
@@ -7105,7 +7149,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "be031c5e70a14c2fbad8"
     },
@@ -7236,7 +7280,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:25+00:00",
-      "last_seen": "2026-12-25T12:53:25+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2806d8af2732087379ab"
     },
@@ -7281,7 +7325,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Nigeria but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2108bcbf0ef359c9ea6b"
     },
@@ -7403,7 +7447,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "809766248fb34474b34c"
     },
@@ -7437,7 +7481,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "9b5cac471fcd87a85bfd"
     },
@@ -7468,7 +7512,7 @@
       "kenya_label": "Remote — verify",
       "kenya_reason": "Remote role, but no country or region is stated.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0d9ccf3abb1edf2a6343"
     },
@@ -7621,7 +7665,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "77aa8f4e1e914698b656"
     },
@@ -7663,7 +7707,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "127c783439a8ef4354cb"
     },
@@ -7785,7 +7829,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "be2e189e70e2e6fb948a"
     },
@@ -7907,7 +7951,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "67f614c9095ac71ba239"
     },
@@ -8028,7 +8072,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "90fcf75fc0d33df1331e"
     },
@@ -8149,7 +8193,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "5d11e8aacb8de05d2cc7"
     },
@@ -8270,7 +8314,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "216b6749ac676510127f"
     },
@@ -8425,7 +8469,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "14e726133c114a4d660e"
     },
@@ -8546,7 +8590,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f657e69b20a4cc0f7b83"
     },
@@ -8666,7 +8710,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "988a00eb1bd1fd727439"
     },
@@ -8788,7 +8832,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "8ec5010f2369d2d866f8"
     },
@@ -8832,7 +8876,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d05ec5146eb524e9c936"
     },
@@ -8958,7 +9002,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "91f278aa11d0c6212b3e"
     },
@@ -9084,7 +9128,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "63266f028a00c9092d6a"
     },
@@ -9210,7 +9254,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "e8b1713e3aea584e5ff0"
     },
@@ -9336,7 +9380,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7a1878e5a2ef473ff1ee"
     },
@@ -9462,7 +9506,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "64ca034bb45a8e8be956"
     },
@@ -9588,7 +9632,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "84be55eb08057493c21f"
     },
@@ -9619,7 +9663,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Japan.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "63eb9310efd8f820db6a"
     },
@@ -9655,7 +9699,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "13ab11a8786cc8bbc8dd"
     },
@@ -9691,7 +9735,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "95c9ebb85be43cf8a376"
     },
@@ -9726,7 +9770,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f57af4ecc2d671d60094"
     },
@@ -9756,7 +9800,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Romania.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "0286f45d8a6a982ebd11"
     },
@@ -9786,7 +9830,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Austria.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "8c6ca1e2cec6dd4e9d67"
     },
@@ -9825,7 +9869,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada, United Kingdom, United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b304b73b78d0fcad4d1a"
     },
@@ -9862,7 +9906,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "a3f91bcaea6b072c4903"
     },
@@ -9905,7 +9949,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "10580d9e68a89b54250e"
     },
@@ -10025,7 +10069,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "513a841a1534b55ca6da"
     },
@@ -10067,7 +10111,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "38fb025555b794c92ec2"
     },
@@ -10225,7 +10269,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "6f5058ff89c593a2ad70"
     },
@@ -10374,7 +10418,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "596bd978a916acf221f3"
     },
@@ -10415,7 +10459,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c078de3bb011ca7aa6d7"
     },
@@ -10468,7 +10512,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt, Ghana but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f69f49163fcaae0eb0f0"
     },
@@ -10522,7 +10566,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "57cb4969f820e41ee094"
     },
@@ -10578,7 +10622,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "5e4871cac46e89f2d992"
     },
@@ -10632,7 +10676,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f7184db1ce3dd15f84a0"
     },
@@ -10773,7 +10817,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "e46d4458cef9cbbe0fc9"
     },
@@ -10807,7 +10851,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "de2f054d13347e05391f"
     },
@@ -10845,7 +10889,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f94f20c34597459f829f"
     },
@@ -10892,7 +10936,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Australia, Canada, United Kingdom, India, United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f68115c113e23e0ecac8"
     },
@@ -10939,7 +10983,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Belgium, Canada, Switzerland, France, Saudi Arabia.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "69f2174fa744de11b7a4"
     },
@@ -10975,7 +11019,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f359d744ba5a489934c3"
     },
@@ -11020,7 +11064,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "045488b1affb9c233e05"
     },
@@ -11058,7 +11102,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7d2040ecaff5127658b4"
     },
@@ -11143,7 +11187,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United Arab Emirates, AM, Australia, Bangladesh, BH, BN, China, HK, Indonesia, Israel, India, IQ, IR, JO, Japan, KG, KH, South Korea, KW, KZ, LA, LB, LK, MM, MN, MO, Malaysia, NP, New Zealand, OM, PF, Philippines, Pakistan, PS, QA, RU, Saudi Arabia, Singapore, TH, TJ, TM, Turkey, Taiwan, UZ, VN, YE.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "23a440456852a2a89eca"
     },
@@ -11215,7 +11259,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "ef466e8dec5bce234c7c"
     },
@@ -11255,7 +11299,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: CY.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2709a442563ffe632e62"
     },
@@ -11293,7 +11337,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2e05304ccddb75deaa4b"
     },
@@ -11330,7 +11374,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "1705bd6c9fa7fe2f5071"
     },
@@ -11364,7 +11408,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: ZM.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "7632a5560c09379ad2ab"
     },
@@ -11402,7 +11446,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "05075defc807ccee59a6"
     },
@@ -11431,7 +11475,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:18+00:00",
-      "last_seen": "2026-12-25T12:53:18+00:00",
+      "last_seen": "2026-12-25T13:23:38+00:00",
       "is_new": false,
       "id": "cad0748f6fcfec2bef95"
     },
@@ -11460,7 +11504,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:18+00:00",
-      "last_seen": "2026-12-25T12:53:18+00:00",
+      "last_seen": "2026-12-25T13:23:38+00:00",
       "is_new": false,
       "id": "70f73a0413aa8d3d3c8f"
     },
@@ -11489,7 +11533,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:18+00:00",
-      "last_seen": "2026-12-25T12:53:18+00:00",
+      "last_seen": "2026-12-25T13:23:38+00:00",
       "is_new": false,
       "id": "7c38688601c7ce0e9196"
     },
@@ -11559,7 +11603,7 @@
       "kenya_label": "Restricted",
       "kenya_reason": "The posting contains an explicit country restriction.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "cc0e7bc4e92bed38de0f"
     },
@@ -11592,7 +11636,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: SN.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "e39b4ffa375daab4840a"
     },
@@ -11622,7 +11666,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The location is worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:18+00:00",
-      "last_seen": "2026-12-25T12:53:18+00:00",
+      "last_seen": "2026-12-25T13:23:38+00:00",
       "is_new": false,
       "id": "400792b8f9c766a85bad"
     },
@@ -11663,7 +11707,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Spain.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c5637113a51f0d915a33"
     },
@@ -11706,7 +11750,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "f83e8ff19367d49c1bcc"
     },
@@ -11741,7 +11785,7 @@
       "kenya_label": "Unclear",
       "kenya_reason": "No location or remote-eligibility information found.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "c41cbf74c88ce42d4f89"
     },
@@ -11773,7 +11817,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Brazil.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "5adad62b9d12f75d87a2"
     },
@@ -11805,7 +11849,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Spain.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "19f3d31f65253658a520"
     },
@@ -11837,7 +11881,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Italy.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "71d4ec75787c1b887d26"
     },
@@ -11870,7 +11914,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Austria.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "057fae2c6c6733ff7f88"
     },
@@ -11974,7 +12018,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "09dbe7ea671f56070fb9"
     },
@@ -12007,7 +12051,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "d26a856ae5d56a816e17"
     },
@@ -12043,7 +12087,7 @@
       "kenya_label": "Restricted",
       "kenya_reason": "The posting contains an explicit country restriction.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "e6ed701bcd6cce43b699"
     },
@@ -12053,27 +12097,29 @@
       "title": "Indonesian Data Annotator",
       "company": "Careerflow",
       "location": "Chemainus, BC, Canada",
-      "description": "",
+      "description": "About the Role We are looking for native or fluent language speakers to help train AI systems by reviewing and annotating content in their language (Indonesian). This is a long-term, remote gig. No prior experience is required. On the job training will be provided. What You Will Do You will work on a variety of projects for our client that require native proficiency in your language. This could include but is not limited to, Review content in your native language (e.g., newspaper articles, website screenshots, advertisements) Draw bounding boxes around specific elements as instructed (e.g., highlight the commercial aspect of an article) Answer structured questions about the content Write short summaries when required Follow clear annotation guidelines to ensure quality and consistency Who Should Apply Native or highly fluent speakers of the target language Students, freelancers, part-time workers, or anyone seeking flexible short-term work People comfortable following written instructions on a computer Skills Required Strong reading comprehension in your language Basic computer skills (no technical background needed) Attention to detail Ability to follow structured instructions Role Details Duration: Minimum 6 months (Long-term Project) Pay Rate: $2.45 USD / hour Hours: 30–40 hours/week Location: Fully remote Work: Not voice-based — text and image annotation only No Interview, only assessment: 15–20 minute language skills assessment Process Please fill out this job application form Sign up at https://data-labeling.careerflow.ai Take the Indonesian Language Assessment: https://data-labeling.careerflow.ai/assessments/2aa0b21a-0c4d-4830-9e6e-dd88de7d3b10 You will be contracted by Careerflow on behalf of one of our clients.",
       "url": "https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/6f3a9d18-cbb3-4baa-89c5-ecd7fdf5bcd1",
       "apply_url": "https://app.dover.com/apply/c9a9b77b-6a08-408d-a99a-251c1444c1b0/6f3a9d18-cbb3-4baa-89c5-ecd7fdf5bcd1",
       "listing_url": "https://jobs.techstars.com/companies/careerflow/jobs/78359771-indonesian-data-annotator",
       "posted_at": "2026-05-12T12:23:18+00:00",
-      "salary": "",
+      "salary": "USD 2 / hour",
       "work_mode": "on_site",
       "countries": [],
       "regions": [],
       "tags": [
         "Reading Comprehension",
+        "image annotation",
+        "bounding box",
         "data annotator",
         "annotator"
       ],
-      "category": "llm",
-      "relevance": 33,
+      "category": "image",
+      "relevance": 43,
       "kenya_score": 12,
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "fccece28a92d1a103cac"
     },
@@ -12108,7 +12154,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "50748efc5154bfa8c761"
     },
@@ -12140,7 +12186,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The description explicitly says worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "5b48d880c8e598e86320"
     },
@@ -12172,7 +12218,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "115f870646804b5860ac"
     },
@@ -12207,7 +12253,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "a06d5548271a416fe22f"
     },
@@ -12239,7 +12285,7 @@
       "kenya_label": "Unclear",
       "kenya_reason": "No location or remote-eligibility information found.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "0280388df7e6a517ad11"
     },
@@ -12273,7 +12319,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United Kingdom.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "a769512939b01e929117"
     },
@@ -12320,7 +12366,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: India.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "6df5aadbeec609f492c8"
     },
@@ -12356,7 +12402,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c2465af65d005b04aa15"
     },
@@ -12388,7 +12434,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The description explicitly says worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "641ec1b19c3be27a781f"
     },
@@ -12434,7 +12480,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "4d423a4e9d9a3167694c"
     },
@@ -12464,7 +12510,7 @@
       "kenya_label": "Unclear",
       "kenya_reason": "No location or remote-eligibility information found.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "9ae81dc123f0af7f20f8"
     },
@@ -12494,7 +12540,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Bangladesh.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "481b5fcddf42ba219c36"
     },
@@ -12537,7 +12583,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b5089e94686cc4f07340"
     },
@@ -12570,7 +12616,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "6847e4f758006f5c9219"
     },
@@ -12615,7 +12661,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Egypt, Tanzania, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "b079ed062a9c539cd8a2"
     },
@@ -12649,7 +12695,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Canada.",
       "first_seen": "2026-12-25T12:53:35+00:00",
-      "last_seen": "2026-12-25T12:53:35+00:00",
+      "last_seen": "2026-12-25T13:23:58+00:00",
       "is_new": false,
       "id": "e3bc10c092290c6aba62"
     },
@@ -12701,7 +12747,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Ghana, South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "588a2c5a785f6e75d309"
     },
@@ -12741,7 +12787,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Philippines.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "e510d6d92fd537e07f5d"
     },
@@ -12775,7 +12821,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Tanzania but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "85e1d72e16f7b3c73248"
     },
@@ -12809,7 +12855,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Uganda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "fced67db6e1c36822da4"
     },
@@ -12844,7 +12890,7 @@
       "kenya_label": "Worldwide",
       "kenya_reason": "The description explicitly says worldwide / work-from-anywhere.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "a48ca2226fdfa8172d8d"
     },
@@ -12877,7 +12923,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "19a0b7b8d9cb279ba2c8"
     },
@@ -12910,7 +12956,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: ZM.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "c48c8b0f49ad1dba1359"
     },
@@ -12943,7 +12989,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "72cb65beb476c7af7b67"
     },
@@ -12976,7 +13022,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: CM.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "23deb3856d89bccae3da"
     },
@@ -13009,7 +13055,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Uganda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "1ab446f268e39fce1864"
     },
@@ -13040,7 +13086,7 @@
       "kenya_label": "Africa eligible",
       "kenya_reason": "The posting is tagged for Africa.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "37ffe27c20dade45287f"
     },
@@ -13141,7 +13187,7 @@
       "kenya_label": "Kenya eligible",
       "kenya_reason": "Kenya is explicitly named in the posting or eligibility data.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "5e2b5537f526b00e8dd5"
     },
@@ -13176,7 +13222,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists South Africa but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "0c69e49d2ff90cb64ce0"
     },
@@ -13214,7 +13260,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Malaysia.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "4128280785a44489e90d"
     },
@@ -13259,7 +13305,7 @@
       "kenya_label": "Other African country",
       "kenya_reason": "Lists Rwanda but not Kenya; treat as location-restricted until confirmed.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "2528d874547351f5b79a"
     },
@@ -13306,7 +13352,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: Colombia.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "39ba044d9c9c3a33e775"
     },
@@ -13345,7 +13391,7 @@
       "kenya_label": "Country-restricted",
       "kenya_reason": "Lists countries but not Kenya: United States.",
       "first_seen": "2026-12-25T12:53:26+00:00",
-      "last_seen": "2026-12-25T12:53:26+00:00",
+      "last_seen": "2026-12-25T13:23:47+00:00",
       "is_new": false,
       "id": "64631cb3b5d8b0480d97"
     }
@@ -13353,18 +13399,18 @@
   "meta": {
     "app": "Annotation Radar",
     "version": "0.1.0",
-    "generated_at": "2026-12-25T12:53:38+00:00",
+    "generated_at": "2026-12-25T13:24:00+00:00",
     "stats": {
-      "total": 224,
+      "total": 225,
       "kenya": 69,
       "strict_kenya": 61,
-      "new": 0,
+      "new": 1,
       "new_kenya": 0,
       "sources": 3,
       "last_run": {
-        "id": 8,
-        "started_at": "2026-12-25T12:53:37+00:00",
-        "finished_at": "2026-12-25T12:53:38+00:00",
+        "id": 16,
+        "started_at": "2026-12-25T13:24:00+00:00",
+        "finished_at": "2026-12-25T13:24:00+00:00",
         "source": "arbeitnow",
         "found": 60,
         "relevant": 0,
@@ -13375,7 +13421,7 @@
     "sources": [
       {
         "source": "freehire",
-        "count": 197
+        "count": 198
       },
       {
         "source": "techstars",
@@ -13401,7 +13447,7 @@
       },
       {
         "category": "image",
-        "count": 15
+        "count": 16
       },
       {
         "category": "video",
