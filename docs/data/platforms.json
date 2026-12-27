@@ -818,18 +818,18 @@
   "meta": {
     "app": "Annotation Radar",
     "version": "0.1.0",
-    "generated_at": "2026-12-27T12:54:35+00:00",
+    "generated_at": "2026-12-27T21:59:46+00:00",
     "stats": {
-      "total": 239,
-      "kenya": 70,
+      "total": 242,
+      "kenya": 69,
       "strict_kenya": 62,
-      "new": 15,
+      "new": 17,
       "new_kenya": 1,
-      "sources": 4,
+      "sources": 5,
       "last_run": {
-        "id": 48,
-        "started_at": "2026-12-27T12:54:34+00:00",
-        "finished_at": "2026-12-27T12:54:35+00:00",
+        "id": 56,
+        "started_at": "2026-12-27T21:59:45+00:00",
+        "finished_at": "2026-12-27T21:59:46+00:00",
         "source": "arbeitnow",
         "found": 60,
         "relevant": 0,
@@ -840,7 +840,7 @@
     "sources": [
       {
         "source": "freehire",
-        "count": 210
+        "count": 212
       },
       {
         "source": "techstars",
@@ -853,16 +853,20 @@
       {
         "source": "jobicy",
         "count": 2
+      },
+      {
+        "source": "himalayas",
+        "count": 1
       }
     ],
     "categories": [
       {
         "category": "llm",
-        "count": 129
+        "count": 130
       },
       {
         "category": "general",
-        "count": 43
+        "count": 46
       },
       {
         "category": "audio",
@@ -874,7 +878,7 @@
       },
       {
         "category": "video",
-        "count": 15
+        "count": 14
       }
     ],
     "platform_count": 49,
