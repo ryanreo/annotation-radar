@@ -1,18 +1,18 @@
 {
   "app": "Annotation Radar",
   "version": "0.1.0",
-  "generated_at": "2026-12-27T21:59:46+00:00",
+  "generated_at": "2026-12-28T15:58:49+00:00",
   "stats": {
-    "total": 242,
-    "kenya": 69,
-    "strict_kenya": 62,
-    "new": 17,
+    "total": 246,
+    "kenya": 70,
+    "strict_kenya": 63,
+    "new": 12,
     "new_kenya": 1,
     "sources": 5,
     "last_run": {
-      "id": 56,
-      "started_at": "2026-12-27T21:59:45+00:00",
-      "finished_at": "2026-12-27T21:59:46+00:00",
+      "id": 64,
+      "started_at": "2026-12-28T15:58:48+00:00",
+      "finished_at": "2026-12-28T15:58:49+00:00",
       "source": "arbeitnow",
       "found": 60,
       "relevant": 0,
@@ -23,7 +23,7 @@
   "sources": [
     {
       "source": "freehire",
-      "count": 212
+      "count": 216
     },
     {
       "source": "techstars",
@@ -45,15 +45,15 @@
   "categories": [
     {
       "category": "llm",
-      "count": 130
+      "count": 132
     },
     {
       "category": "general",
-      "count": 46
+      "count": 47
     },
     {
       "category": "audio",
-      "count": 36
+      "count": 37
     },
     {
       "category": "image",
