@@ -1,18 +1,18 @@
 {
   "app": "Annotation Radar",
   "version": "0.1.0",
-  "generated_at": "2026-12-29T14:47:04+00:00",
+  "generated_at": "2026-12-29T23:17:44+00:00",
   "stats": {
     "total": 258,
     "kenya": 71,
     "strict_kenya": 63,
-    "new": 19,
+    "new": 16,
     "new_kenya": 2,
     "sources": 6,
     "last_run": {
-      "id": 80,
-      "started_at": "2026-12-29T14:47:03+00:00",
-      "finished_at": "2026-12-29T14:47:04+00:00",
+      "id": 88,
+      "started_at": "2026-12-29T23:17:44+00:00",
+      "finished_at": "2026-12-29T23:17:44+00:00",
       "source": "arbeitnow",
       "found": 60,
       "relevant": 0,
